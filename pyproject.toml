@@ -1,0 +1,15 @@
+[project]
+name = "fleetsense-forecasting"
+version = "0.1.0"
+description = "Hourly demand forecasting service"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas",
+    "scikit-learn",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
